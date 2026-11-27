@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family:Onest-Regular ;
+    src: url(fonts/Onest-Regular.ttf);
+}
+@font-face {
+    font-family:Onest-Light;
+    src: url(fonts/Onest-Light.ttf);
+}
+.nav_container{
+    margin: 40px 370px 0 370px;
+    display: flex;
+    align-items: center;
+}
+.nav_menu{
+    display: flex;
+    gap: 40px;
+    margin-left: 120px;
+}
+.logo_text{
+    font-family: Onest-Regular;
+    font-size: 15px;
+    letter-spacing: 50%;
+    color: #575C7D;
+}
+.vector{
+    width: 3.5px;
+    height: 3.5px;
+    vertical-align: middle;
+}
+.nav_button{
+    width: auto;
+    height: 41px;
+    padding: 10px 22px;
+    border: 1px solid black ;
+    border-radius: 20px;
+    background-color: white;
+    }
+.nav_a{
+    color: black;
+    text-decoration: none;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1331px;
+    margin: 40px 300px 0 289px;
+    /* background-color: black; */
+}
+.logo-p{
+    font-size: 214px;
+    padding: 0 88px 0 79px;
+    font-family: Onest-Light;
+    color: #575C7D;
+}
+.menu{
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 1331px;
+    margin: 40px 300px 0 289px;
+}
+.fotbolka{
+    width: 174px;
+    height: 216px;
+    background-color: #B3CDFF;
+    border-radius: 19px;
+    border: none;
+}
+

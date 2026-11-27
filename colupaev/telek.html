@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Видеосервис</title>
+  <link rel="stylesheet" href="telek.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <header class="header">
+      <div class="header__logo">
+        <img class="logo" src="img/sign.png" alt="logo">
+        <p class="header__logo-name">Видеосервис</p>
+      </div>
+      <form action="#">
+        <input class="header__search" type="text" placeholder="Поиск...">
+        <input class="nav-button" type="button" value="Найти">
+      </form>
+       <form action="#" class="header__login">
+        <input type="button" class="login-button" popovertarget="modal" value="Войти">
+    </form>
+    </header>
+
+    <nav class="nav">
+      <a class="nav__link" href="wed.html">Фильмы</a>
+      <a class="nav__link" href="telek.html">Телеканалы</a>
+    </nav>
+   
+    <div class="scroll">
+
+       <div class="channel">
+        <img class="channel__img" src="img/logo.png" alt="Первый канал">
+        <div class="channel__program">
+          <div class="channel__name"><b>Первый канал</b></div>
+          <div class="schedule">
+            <span class="time">13:00</span>
+            <span class="title">Новости (с субтитрами)</span>
+          </div>
+          <div class="schedule">
+            <span class="time">14:00</span>
+            <span class="title">Давай поженимся</span>
+          </div>
+          <div class="schedule">
+            <span class="time">15:00</span>
+            <span class="title">Другие новости</span>
+          </div>
+        </div>
+      </div>
+      
+
+      <div class="channel">
+        <img class="channel__img channel__img--twoxtwo" src="img/2x2.png" alt="2x2">
+        <div class="channel__program">
+          <div class="channel__name"><b>2x2</b></div>
+          <div class="schedule">
+            <span class="time">13:00</span>
+            <span class="title">МУЛЬТ ТВ. Сезон 4, 7 серия</span>
+          </div>
+          <div class="schedule">
+            <span class="time">14:00</span>
+            <span class="title">ПОДОЗРИТЕЛЬНАЯ СОВА. Сезон 7, 7 серия</span>
+          </div>
+          <div class="schedule">
+            <span class="time">15:00</span>
+            <span class="title">БУРДАШЕВ. Сезон 1, 20 серия</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="channel">
+        <img class="channel__img channel__img--rkb" src="img/rbc.png" alt="РБК">
+        <div class="channel__program">
+          <div class="channel__name"><b>РБК</b></div>
+          <div class="schedule">
+            <span class="time">13:00</span>
+            <span class="title">ДЕНЬ. Горючая смесь: как бороться с суррогатом на АЗС</span>
+          </div>
+          <div class="schedule">
+            <span class="time">14:00</span>
+            <span class="title">ДЕНЬ. Главные темы</span>
+          </div>
+          <div class="schedule">
+            <span class="time">15:00</span>
+            <span class="title">Главные новости</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="channel">
+        <img class="channel__img" src="img/lo.png" alt="AMEDIA PREMIUM">
+        <div class="channel__program">
+          <div class="channel__name"><b>AMEDIA PREMIUM</b></div>
+          <div class="schedule">
+            <span class="time">13:00</span>
+            <span class="title">Клиент всегда мёртв</span>
+          </div>
+          <div class="schedule">
+            <span class="time">14:00</span>
+            <span class="title">Голодные игры: Сойка-пересмешница. Часть I</span>
+          </div>
+          <div class="schedule">
+            <span class="time">15:00</span>
+            <span class="title">Секс в большом городе</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <img src="img/logo1.png" alt="logo">
+      <div class="footer__info">
+        <p>426057, Россия, Удмуртская Республика, г. Ижевск, ул. Карла Маркса, 246 (ДК «Металлург»)</p>
+        <p>+7 (3412) 93-88-61, 43-29-29</p>
+        <a href="https://htc-cs.ru">htc-cs.ru</a>
+      </div>
+    </div>
+  </footer>
+ <div class="modal" id="modal" popover>
+    <h1 class="modal__title">Вход</h1>
+    <form class="modal__form" action="#">
+        <input class="modal__txt-input" placeholder="Логин" type="text">
+        <input class="modal__txt-input" placeholder="Пароль" type="password">
+        <div class="modal__remember">
+            <input type="checkbox" id="check1" class="modal__check">
+            <label for="check1" class="modal__label">
+                <span class="checkmark">✔</span>
+                Запомнить
+            </label>
+        </div>
+        <input type="button" class="login-button modal__submit" value="Войти">
+    </form>
+</div>
+
+</body>
+</html>

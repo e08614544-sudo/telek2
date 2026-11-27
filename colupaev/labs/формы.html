@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="формы.css">
+</head>
+<body>
+    <div class="form-container">
+    <h1>Заявка</h1>
+    <p class="subtitle">Пожалуйста, заполните форму. Обязательные поля помечены *</p>
+
+    <form>
+
+        <fieldset>
+            <legend>Контактная информация</legend>
+            
+            <div class="form-row">
+                <label for="name">Имя *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-row">
+                <label for="phone">Телефон</label>
+                <input type="text" id="phone" name="phone">
+            </div>
+
+            <div class="form-row">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Персональная информация</legend>
+
+            <div class="form-row">
+                <label for="age">Возраст *</label>
+                <input type="number" id="age" name="age" required>
+            </div>
+
+            <div class="form-row">
+                <label for="gender">Пол</label>
+                <select id="gender" name="gender">
+                    <option value="female" selected>Женщина</option>
+                    <option value="male">Мужчина</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="qualities">Перечислите личные качества</label>
+                <textarea id="qualities" name="qualities"></textarea>
+            </div>
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Выберите ваших любимых животных</legend>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="animal" value="zebra"> Зебра</label>
+                <label><input type="checkbox" name="animal" value="cat"> Кошка</label>
+                <label><input type="checkbox" name="animal" value="anaconda"> Анаконда</label>
+                <label><input type="checkbox" name="animal" value="human"> Человек</label>
+                <label><input type="checkbox" name="animal" value="elephant"> Слон</label>
+                <label><input type="checkbox" name="animal" value="antelope"> Антилопа</label>
+                <label><input type="checkbox" name="animal" value="pigeon"> Голубь</label>
+                <label><input type="checkbox" name="animal" value="crab"> Краб</label>
+            </div>
+        </fieldset>
+
+
+        <fieldset>
+            <legend>Выберите должность</legend>
+            <div class="radio-group">
+                <label><input type="radio" name="position" value="cleaner"> Уборщик</label>
+                <label><input type="radio" name="position" value="trainer"> Тренер</label>
+                <label><input type="radio" name="position" value="programmer" checked> Программист</label>
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>времена года</legend>
+            <div class="radio-group">
+                <label><input type="radio" name="position" value="cleaner"> зима</label>
+                <label><input type="radio" name="position" value="trainer"> весна</label>
+                <label><input type="radio" name="position" value="programmer" checked> лето</label>
+                <label><input type="radio" name="position" value="trainer"> осень</label>
+            </div>
+        </fieldset>
+
+        <button type="submit">Отправить информацию</button>
+    </form>
+</div>
+
+
+
+
+</body>
+</html>

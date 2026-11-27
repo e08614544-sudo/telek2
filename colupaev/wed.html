@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    
+
+</head>
+<body>  
+ <div class="container">
+        <header class="header">
+            <div class="header_logo">
+                <img class="logo" src="img/sign.png" alt="logo">
+                <p class = "logo_name">Видеосервис</p>
+            </div>
+            <form action="">
+                <input class="header_search" type="text" placeholder="Поиск...">
+                <input class="nav_button" type="button" value="Найти">
+            </form>
+    <form action="" class="header__login">
+        <input type="button" class="login-button" popovertarget="modal" value="Войти">
+    </form>
+        </header>
+        <nav class="nav">
+            <a class="nav_a"  href="#">Фильмы</a>
+            <a class="nav_a" href="telek.html">Телеканалы</a>
+        </nav>
+        <div class="movies">
+            <p class="movies-h">&#128293; Новинки</p>
+
+        <div class="new">
+            <div class="new-item">
+            <img class="new-item_img" src="img/i.png" alt="movie cat">
+            <p>Мульт в кино. Выпуск №103. Некогда грустить!</p>
+            <p class="new-item__desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus esse ex odit itaque sapiente! Ex molestias non animi veritatis nostrum. Harum dicta consectetur obcaecati soluta quia illo dolores expedita aut?</p>
+            </div>
+                       <div class="new-item">
+            <img class="new-item_img" src="img/picture(1).png" alt="movie cat">
+            <p>Новый бэтмен</p>
+            <p class="new-item__desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus esse ex odit itaque sapiente! Ex molestias non animi veritatis nostrum. Harum dicta consectetur obcaecati soluta quia illo dolores expedita aut?</p>
+            </div>
+                       <div class="new-item">
+            <img class="new-item_img" src="img/1111.png" alt="movie cat">
+            <p>Однажды... в Голливуде</p>
+            <p class="new-item__desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus esse ex odit itaque sapiente! Ex molestias non animi veritatis nostrum. Harum dicta consectetur obcaecati soluta quia illo dolores expedita aut?</p>
+            </div>
+                        <div class="new-item">
+            <img class="new-item_img" src="img/image (1).png" alt="movie cat">
+            <p>Стриптизёрши</p>
+            <p class="new-item__desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus esse ex odit itaque sapiente! Ex molestias non animi veritatis nostrum. Harum dicta consectetur obcaecati soluta quia illo dolores expedita aut?</p>
+            </div>
+        </div>
+        </div>
+        <div class="ganres-gallery">
+            <h1 class="movie-h">Жанры</h1>
+            <div class="ganres">
+                <div class="ganres__item comedy">
+                <p class="ganres__item-emj">&#128513;</p>
+                <p class="ganres__item-p">Комедии</p>
+                </div>
+                <div class="ganres__item drama">
+                <p class="ganres__item-emj">&#128557;</p>
+                <p class="ganres__item-p">Драма</p>
+                </div>
+                <div class="ganres__item fantasy">
+                <p class="ganres__item-emj">&#128125;</p>
+                <p class="ganres__item-p">Фантастика</p>
+                </div>               
+                <div class="ganres__item horror">
+                <p class="ganres__item-emj">&#128123;</p>
+                <p class="ganres__item-p">Ужасы</p>
+                </div>
+
+            </div>
+        </div>
+        </div>
+        <footer class="footer">
+            <div class="container footer-container">
+                <img src="img/logo1.png" alt="logo">
+                <div class="footer-info">
+                    <p class = "footer-info-p">426057, Россия, Удмуртская Республика, г. Ижевск, ул. Карла Маркса, 246 (ДК «Металлург»)</p>
+                    <p class = "footer-info-p">+7 (3412) 93-88-61, 43-29-29</p>
+                    <a class="footer-info-a" href="https://htc-cs.ru">htc-cs.ru</a>
+                </div>
+            </div>
+        </footer>
+    <div class="modal" id="modal" popover>
+    <h2 class="modal__title">Вход</h2>
+    <form class="modal__form" action="">
+        <input class="modal__txt-input" placeholder="Логин" type="text">
+        <input class="modal__txt-input" placeholder="Пароль" type="password">
+        <div class="modal__remember">
+            <input type="checkbox" id="check1" class="modal__check">
+            <label for="check1" class="modal__label">
+                <span class="checkmark">✔</span>
+                Запомнить
+            </label>
+        </div>
+        <input type="button" class="login-button modal__submit" value="Войти">
+    </form>
+</div>
+
+</body>
+</html>
